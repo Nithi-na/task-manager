@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>My Tasks</h1>
+            <p>Organize your day, one task at a time.</p>
+        </header>
+
+        <section class="task-input">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task..."
+            >
+            <button id="addTaskBtn">Add Task</button>
+        </section>
+
+        <section class="filters">
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="active">
+                Active
+            </button>
+
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+        </section>
+
+        <section class="task-section">
+            <ul id="taskList"></ul>
+            <p id="emptyMessage">No tasks yet. Add your first task!</p>
+        </section>
+
+        <footer>
+            <p id="taskCount">0 tasks remaining</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
